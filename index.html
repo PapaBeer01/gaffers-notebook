@@ -181,6 +181,14 @@ input[type=search]{width:min(100%,260px)}
 .pc .top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
 .pc .sc{font:30px/1 Anton,Impact,sans-serif;background:var(--sun);color:#0d1410;border-radius:8px;padding:4px 8px}
 .pc .nm{font-weight:800;line-height:1.2}.pc .sub{font-size:13px;color:var(--mute)}
+.spot{margin-top:16px}.spot .bigcard{margin-bottom:18px}
+.p9 .r{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr) 4.6em;gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--rule);font-size:14px}
+.p9 .t{position:relative;height:16px;background:rgba(255,255,255,.06);border-radius:8px}.p9 .t i{position:absolute;left:0;top:0;bottom:0;border-radius:8px}.p9 .t b{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink);opacity:.7}
+.p9 .v{text-align:right;font-weight:800;font-size:13px}.p9 .v span{display:block;font-weight:400;color:var(--mute);font-size:11px}
+.likes{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:10px;margin-top:8px}
+.likes button{background:var(--card);border:1.5px solid var(--rule);border-radius:12px;padding:10px;text-align:left;color:inherit;font:inherit;cursor:pointer}.likes b{display:block}
+.against{border-left:4px solid var(--red);padding:4px 0 4px 14px;margin-top:14px}
+@media(max-width:520px){.p9 .r{grid-template-columns:minmax(0,7.5em) minmax(0,1fr) 4.2em}}
 .btk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0 18px}
 .btk div{background:var(--card);border:2px solid var(--ink);border-radius:12px;padding:10px}.btk b{display:block;font:34px/1 Anton,Impact,sans-serif;color:var(--good)}.btk span{font-size:13px;color:var(--mute)}
 .pc .gap{display:inline-block;background:var(--good);color:#0d1410;font-weight:800;font-size:12px;border-radius:999px;padding:2px 8px}.pc .fd{display:inline-block;border:1.5px solid var(--sun);color:var(--sun);font-weight:800;font-size:11px;border-radius:999px;padding:1px 7px;margin-left:4px}
@@ -195,6 +203,9 @@ input[type=search]{width:min(100%,260px)}
 <section class="band" id="s-break" style="background:color-mix(in srgb,var(--good) 8%,var(--bg))"><div class="wrap">
  <h2 id="bttitle"></h2><div class="body"><p class="lede" id="btintro"></p></div>
  <div class="btk" id="btk"></div>
+ <h3 id="btsph" style="margin-top:28px"></h3><p class="small" id="btspn"></p>
+ <div class="tabs" id="btsptabs" style="margin-top:10px"></div><div id="btsp"></div>
+ <h3 id="btlisth" style="margin-top:40px"></h3><p class="small" id="btlistn"></p>
  <div class="tabs" id="bttabs"></div><div class="cards" id="btcards"></div>
  <h3 id="btctitle" style="margin-top:26px"></h3>
  <div class="ctl"><label>Find a player<input type="search" id="btq" list="btql" placeholder="Type a name"></label><datalist id="btql"></datalist></div>
@@ -457,6 +468,26 @@ function render(){
  sec(()=>{const b=w.breakthrough,A=R.breakthrough;if(!b||!A){$('#s-break').hidden=true;$$('.snav a[href="#s-break"]').forEach(a=>a.hidden=true);return}
   set('#bttitle',b.title);set('#btintro',b.intro);set('#btctitle',b.chartTitle);set('#btnote',b.chartNote);paras('#btmore',b.more);
   const S=R.btStats||{};$('#btk').innerHTML=[[S.pool?.toLocaleString(),'U21s outside the top five with 600+ minutes'],[S.above,'match or beat the top-five average for their position'],[S.leagues,'leagues they play in']].map(x=>`<div><b>${x[0]??'n/a'}</b><span>${esc(x[1])}</span></div>`).join('');
+  set('#btsph',b.spotTitle);set('#btspn',b.spotNote);set('#btlisth',b.listTitle);set('#btlistn',b.listNote);
+  const D=(b.deep||[]).filter(d=>A.find(p=>p.k===d.key));let di=0;
+  const dS=()=>{if(!D.length){$('#btsptabs').innerHTML='';$('#btsp').innerHTML='';return}
+   $('#btsptabs').innerHTML=D.map((d,i)=>{const p=A.find(x=>x.k===d.key);return`<button class="tab" data-di="${i}" aria-pressed="${i===di}">${esc(sn(p.n))}</button>`}).join('');
+   const d=D[di],p=reg(A.find(x=>x.k===d.key)),pf=R.prof[p.k]||{},av=R.t5avg[p.p]||{},T=pf.tot||{},pos=(PN[p.p]||p.p).toLowerCase();
+   const skl=(p.p==='GK'?RADGK:RAD).map(n=>{const i=R.skills.indexOf(n);return{n,t:'',a:av.sk?av.sk[i]:null,b:p.sk?p.sk[i]:null}}).filter(o=>o.a!=null&&o.b!=null);
+   const keys=(KEYS[p.p]||KEYS.CM).filter(k=>pf.raw&&pf.raw[k]!=null&&av.m&&av.m[k]!=null&&av.m[k]>0);
+   $('#btsp').innerHTML=`<div class="spot"><div class="grid2"><div>
+    <div class="bigcard" data-k="${esc(p.k)}" tabindex="0" role="button"><div class="top"><span class="sc">${Math.round(p.s)}</span><span class="sub" style="text-align:right">${esc(PN[p.p])}${p.d?' · '+esc(p.d):''}<br>${esc(p.r)}</span></div><div class="nm">${esc(p.n)}</div><div class="sub">${esc(p.a)} · ${esc(p.t)} · ${esc(SL(p.l))} · ${fmtM(p.mv)}</div>
+     <div class="strip"><div><b>${p.pct}%</b><span>of top-five ${esc(pos)}s rated lower</span></div><div><b>${fsig(p.gap)}</b><span>vs top-five average</span></div><div><b>${p.m.toLocaleString()}</b><span>minutes${p.p!=='GK'&&T.goals!=null?` · ${Math.round(T.goals)}G ${Math.round(T.assists||0)}A`:''}</span></div></div><span class="tapme">Tap for card</span></div>
+     ${d.kicker?`<span class="kick">${esc(d.kicker)}</span>`:''}<h3 style="margin-top:8px">${esc(d.title||'')}</h3><div class="body">${(d.why||[]).map(t=>`<p>${esc(t)}</p>`).join('')}</div></div>
+    <div><h4>Against the average top-five ${esc(pos)}</h4><div class="fig" id="btsprad" style="height:clamp(280px,40vw,360px)"><svg></svg></div><p class="small">Green: ${esc(sn(p.n))}. Dashed: the average top-five-league ${esc(pos)} (${av.n||'n/a'} players, 900+ minutes). League-adjusted, 0 to 100.</p>
+     <h4 style="margin-top:16px">Skill by skill</h4><p class="small">Grey dot: top-five average. Coloured dot: ${esc(sn(p.n))}.</p><div class="dmb" id="btspsk"></div></div></div>
+    ${keys.length?`<h4 style="margin-top:26px">Per 90 minutes, next to the top-five average</h4><p class="small">Raw numbers from his own league, not adjusted for league strength, so read these as style rather than level. The line marks the top-five average; a full bar is three times it.</p><div class="p9">${keys.map(k=>{const v=pf.raw[k],m=av.m[k],hib=PRM[k]?PRM[k][3]:1,rat=v/m,w=Math.min(100,rat/3*100),good=hib?rat>=1:rat<=1;return`<div class="r"><span>${esc(PRM[k]?PRM[k][1]:k)}</span><span class="t"><i style="width:${w}%;background:${good?'var(--good)':'#e9a23b'}"></i><b style="left:33.3%"></b></span><span class="v">${v}<span>avg ${m}</span></span></div>`}).join('')}</div>`:''}
+    ${p.like&&p.like.length?`<h4 style="margin-top:26px">Plays most like</h4><p class="small">The top-five-league ${esc(pos)}s whose league-adjusted skill profile is closest to his. Tap one to compare.</p><div class="likes">${p.like.map(reg).map(x=>`<button data-k="${esc(x.k)}"><b>${esc(x.n)}</b><span class="small">${esc(x.a??'')}, ${esc(x.t)} · ${esc(SL(x.l))} · ${fmtM(x.mv)} · score ${Math.round(x.s)}</span></button>`).join('')}</div>`:''}
+    ${pf.last?`<p class="small" style="margin-top:14px">Last season: ${pf.last.g} goals, ${pf.last.a} assists in ${pf.last.m.toLocaleString()} minutes for ${esc(pf.last.t)} (${esc(SL(pf.last.l))}).</p>`:''}
+    <div class="body" style="margin-top:18px">${(d.verdict||[]).map(t=>`<p>${esc(t)}</p>`).join('')}</div>${d.against?`<div class="body against"><p><b>The case against.</b> ${esc(d.against)}</p></div>`:''}</div>`;
+   fig('#btsprad',(svg,W0,H)=>{svg.innerHTML=radar([[av.sk||[],'var(--mute)',.03,1],[p.sk,'var(--good)',.32]],W0,H,p.p==='GK'?RADGK:RAD)});
+   dumb($('#btspsk'),skl,100,'a','b',o=>(o.b>o.a?'+':'')+(o.b-o.a))};
+  $('#btsptabs').onclick=e=>{const t=e.target.closest('[data-di]');if(t){di=+t.dataset.di;dS()}};dS();
   const G={all:'All',def:'Defence',mid:'Midfield',att:'Attack'},GP={def:['GK','CB','FB'],mid:['DM','CM','AM'],att:['W','ST']};let g='all';
   const dB=()=>{$('#bttabs').innerHTML=Object.entries(G).map(([k,v])=>`<button class="tab" data-g="${k}" aria-pressed="${k===g}">${v}</button>`).join('');
    const L=A.filter(p=>g==='all'||GP[g].includes(p.p)).map(reg);

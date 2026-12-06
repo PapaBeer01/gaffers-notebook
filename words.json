@@ -1037,6 +1037,168 @@
    "The most complete case is Gianluca Prestianni. Benfica's 20-year-old winger beats the top-five winger average on seven of the eight skills and rates higher than 88% of top-five wingers, with 7 goals and 4 assists in 1,020 minutes. Bruno Quiñonez at Vancouver (7 goals, 7 assists) and Taha Habroune at Columbus, who has already played 2,549 minutes in central midfield, are the MLS names to know.",
    "For pure goals, look at Will Lankshear: 14 non-penalty goals in 1,213 Championship minutes for Middlesbrough, 1.04 per 90, from 11.9 non-penalty xG. Marcus Haagensen Reed, 18, has 11 for Aalesund in Norway. The youngest players over the bar are three 17-year-olds: Adri Mehmeti (New York Red Bulls), Cavan Sullivan (Philadelphia Union) and Axel Ostvold Aamodt (Stabæk, in Norway's second tier). Find them in the chart.",
    "Goalkeepers make up 39 of the 158. Keeper ratings lean on save numbers, which swing a lot over a few hundred minutes, so the list shows only the best one: Diogo Ferreira, 19, of Benfica's B team in Liga Portugal 2. He rates higher than every top-five keeper, but on 810 minutes treat that as a flag to watch, not a verdict."
+  ],
+  "spotTitle": "Twelve to watch, in depth",
+  "spotNote": "Pick a name. Each profile compares him with the average top-five-league player in his position, shows the top-five players he most resembles, and makes the case against.",
+  "listTitle": "All twelve at a glance",
+  "listNote": "Filter by area of the pitch. Tap any card for the full player card.",
+  "deep": [
+   {
+    "key": "tm801446",
+    "kicker": "Goalkeeper · the outlier",
+    "title": "Benfica's reserve keeper is stopping almost everything",
+    "why": [
+     "Diogo Ferreira has played 810 minutes for Benfica's B team in Liga Portugal 2. He has saved 90% of the shots on target he has faced, conceded 0.44 goals per 90 and kept a clean sheet in five of his nine games.",
+     "After adjusting for the level of the league, his shot-stopping rating is 100 and his reliability 96, against top-five-league averages of 57 and 54. His distribution, 63 against an average of 42, says he is comfortable with the ball at his feet too."
+    ],
+    "verdict": [
+     "No top-five keeper rates higher on our scale right now, which is why he heads the list. At 19, and on a Transfermarkt value of €800k, he is the kind of name a recruitment team files away and watches every week."
+    ],
+    "against": "Nine games is a tiny sample for a goalkeeper, and save percentage is the noisiest number in football. He also stays on his line: his sweeping rating is 28 against a top-five average of 65. One bad month could cut this rating hard."
+   },
+   {
+    "key": "ss1897832",
+    "kicker": "Centre-back · stopper",
+    "title": "An €800k stopper who wins nearly everything",
+    "why": [
+     "Massire Sylla rates higher than 95% of top-five-league centre-backs on our scale, the strongest outfield profile on the list. He makes 7.0 tackles and interceptions, 8.5 clearances and wins 3.4 aerial duels per 90 for Union Saint-Gilloise, at a 69% win rate in the air.",
+     "League-adjusted, his ball winning is 98 against a top-five centre-back average of 84 and his aerial ability 94 against 71. He is a threat at set pieces too: 13 shots and a goal from 0.9 non-penalty xG in 989 minutes."
+    ],
+    "verdict": [
+     "This is a classic stopper profile, priced at €800k. The defending numbers already sit at the top end of what centre-backs do in the big five leagues."
+    ],
+    "against": "He barely carries the ball: his ball-carrying rating is 19 against an average of 67, and his chance creation is 55 against 81. His discipline rating is 23, so cards are a risk. A top-five club would be buying a defender, not a ball-player."
+   },
+   {
+    "key": "ss1190941",
+    "kicker": "Attacking midfielder · shadow striker",
+    "title": "A number 10 who plays like a forward",
+    "why": [
+     "Rafik El Arguioui has 7 goals from 4.8 non-penalty xG in 1,204 Eredivisie minutes for Cambuur: 0.52 non-penalty goals and 3.1 shots per 90, with 4.5 touches in the opposition box.",
+     "League-adjusted, his goal threat is 95 against a top-five attacking-midfield average of 84, his dribbling 92 against 75 and his aerial ability 92 against 67. He wins 1.4 aerial duels per 90, unusual for a 10."
+    ],
+    "verdict": [
+     "He rates higher than 92% of top-five attacking midfielders. At €500k he is the cheapest outfield player in the twelve, and the profile is a second striker more than a playmaker."
+    ],
+    "against": "The rest of the game is thin. His progressive passing is 12 against an average of 85, ball security 10 against 58 and ball winning 14 against 80, and he is dispossessed 2.5 times per 90. Seven goals from 4.8 xG is also finishing above his chances, which rarely lasts."
+   },
+   {
+    "key": "ss1440668",
+    "kicker": "Full-back · attacking",
+    "title": "A right-back who creates like a winger",
+    "why": [
+     "Ali Maamar's chance creation rating is 98 against a top-five full-back average of 80, and his ball carrying 99 against 74. For Anderlecht he makes 4.1 progressive carries and 1.8 key passes per 90, and his 3.1 expected assists have produced 2 assists in 1,105 minutes.",
+     "This is his second season as a regular: last season he played 1,363 minutes for Anderlecht with 3 assists. He is still winning the ball back at a good rate, with ball winning of 90 against an average of 85."
+    ],
+    "verdict": [
+     "He rates higher than 90% of top-five full-backs, and at €2.5m the attacking output already matches the full-backs the big clubs pay far more for."
+    ],
+    "against": "He gives the ball away: ball security is 33 against an average of 66. His box defending is 44 against 84, and he has 14 shots without a goal this season. A coach who wants a defender first will see the risk before the reward."
+   },
+   {
+    "key": "ss1201395",
+    "kicker": "Winger · inside forward",
+    "title": "The most complete case on the list",
+    "why": [
+     "Gianluca Prestianni beats the top-five winger average on seven of the eight radar skills. League-adjusted, his ball carrying is 98 against 62, his dribbling 91 against 58, his chance creation 99 against 83 and his goal threat 96 against 78.",
+     "For Benfica he makes 3.2 successful dribbles, 7.6 progressive carries and 8.7 touches in the box per 90, and he still wins the ball back 6.6 times per 90. He has 7 goals and 4 assists in 1,020 minutes, already more than last season's 3 goals and 6 assists in 1,832."
+    ],
+    "verdict": [
+     "He rates higher than 88% of top-five wingers. Of the twelve, he is the one whose whole game looks ready for a bigger league now."
+    ],
+    "against": "Seven goals from 2.8 non-penalty xG is finishing far above his chances, and that will cool. His ball security, 64 against an average of 66, is the one radar skill below par. At €20m on Transfermarkt he is also the most expensive player here, so he is no bargain."
+   },
+   {
+    "key": "ss1468930",
+    "kicker": "Central midfielder · attacking eight",
+    "title": "The workload is already there",
+    "why": [
+     "Taha Habroune has played 2,549 minutes in 35 games for Columbus Crew, by far the most on the list. Over that much football his numbers carry weight: goal threat 97 against a top-five central-midfield average of 78, chance creation 97 against 83, ball carrying 98 against 72 and ball winning 88 against 77.",
+     "Per 90 he makes 1.9 key passes, 3.7 progressive carries and 4.1 tackles and interceptions. That has added up to 6 goals and 4 assists, from 4.5 non-penalty xG and 5.9 expected assists."
+    ],
+    "verdict": [
+     "He rates higher than 88% of top-five central midfielders, and he is a genuine box-to-box eight who contributes at both ends. At 20 and €5.2m he is the safest pick of the twelve."
+    ],
+    "against": "He is weak in the air (32 against an average of 54) and loses the ball more than you would like: ball security is 47 against 62, and he is dispossessed 1.5 times per 90. MLS is also a step below the leagues he would be moving to."
+   },
+   {
+    "key": "ss1510914",
+    "kicker": "Winger · inside forward",
+    "title": "Goals, assists and nearly ten touches in the box",
+    "why": [
+     "Bruno Quiñonez has 7 goals and 7 assists for Vancouver Whitecaps in 1,233 minutes. Per 90 he takes 3.9 shots, makes 8.5 progressive carries and has 9.8 touches in the opposition box, more than any other winger in the twelve.",
+     "League-adjusted, his ball carrying is 98 against a top-five winger average of 62, his shooting 97 against 72 and his off-ball movement 97 against 70. He beats the average on six of the eight radar skills."
+    ],
+    "verdict": [
+     "He rates higher than 86% of top-five wingers. His 1,233 minutes are spread over 27 games, an average of 46, so a lot of this has come as an impact substitute."
+    ],
+    "against": "Short spells off the bench can flatter per-90 numbers. His ball security is 36 against an average of 66, and his ball winning 68 against 86, so he does little without the ball."
+   },
+   {
+    "key": "ss1566319",
+    "kicker": "Attacking midfielder · shadow striker",
+    "title": "A 19-year-old dribbler on a small sample",
+    "why": [
+     "Thierry Fidjeu-Tazemeta has 3 goals from 2.6 non-penalty xG in 619 minutes for Kaiserslautern in the 2. Bundesliga. He completes 3.5 dribbles per 90 at a 59% success rate and takes 3.2 shots.",
+     "League-adjusted, his dribbling is 96 against a top-five attacking-midfield average of 75 and his goal threat 93 against 84. He also wins 1.6 aerial duels per 90."
+    ],
+    "verdict": [
+     "He rates higher than 83% of top-five attacking midfielders, and at 19 he is one of the youngest names here. The profile is a forward who drifts into the 10 space."
+    ],
+    "against": "619 minutes is barely over our 600-minute bar. He does not create for others: chance creation is 15 against an average of 83, progressive passing 12 against 85, and he has no assists. His ball security is 9 against 58."
+   },
+   {
+    "key": "ss1863042",
+    "kicker": "Central midfielder · playmaker",
+    "title": "The midfielder who does the unglamorous work at a top-five level",
+    "why": [
+     "Justin Janssen makes 16.2 progressive passes per 90 for Nordsjælland with an 88% pass completion. League-adjusted, his progressive passing is 96 against a top-five central-midfield average of 81, and his ball security 85 against 62.",
+     "He also defends: 4.6 tackles and interceptions and 7.6 ball recoveries per 90, for a ball-winning rating of 96 against an average of 77. He has 3 goals and an assist in 1,273 minutes, after 2 goals and 2 assists in 828 minutes last season, so his role has grown."
+    ],
+    "verdict": [
+     "He rates higher than 83% of top-five central midfielders. He is a deep playmaker who also wins the ball, valued at €1.5m."
+    ],
+    "against": "He does not run with the ball: 0.64 progressive carries per 90 and a ball-carrying rating of 31 against 72. Three goals from 1.0 non-penalty xG flatters his scoring, and his off-ball movement is 40 against 67."
+   },
+   {
+    "key": "fbwill lankshear_2005",
+    "kicker": "Striker · poacher",
+    "title": "The purest finisher in the group",
+    "why": [
+     "Will Lankshear has 14 non-penalty goals in 1,213 Championship minutes for Middlesbrough, 1.04 per 90. The chances back it up: 11.9 non-penalty xG, 0.88 per 90, from 4.0 shots and 5.9 touches in the box per 90.",
+     "League-adjusted, his goal threat is 97 against a top-five striker average of 88. His ball security, 80 against 53, says he keeps it simple and rarely loses it."
+    ],
+    "verdict": [
+     "He rates higher than 83% of top-five strikers. Scoring slightly above xG, rather than far above it, makes this one of the more trustworthy goal records in the twelve."
+    ],
+    "against": "He does one thing. He has no assists, his dribbling is 23 against an average of 71, his ball winning 22 against 72 and his aerial ability 34 against 58. He beats the top-five average on only two of the eight radar skills, so he needs a team built to feed him."
+   },
+   {
+    "key": "ss2126038",
+    "kicker": "Striker · poacher",
+    "title": "Eighteen, with 11 goals in Norway",
+    "why": [
+     "Marcus Haagensen Reed has 11 goals and 4 assists in 1,138 minutes for Aalesund in the Eliteserien, from 8.1 non-penalty xG. Per 90 that is 0.87 non-penalty goals, 3.4 shots and 3.1 aerial duels won.",
+     "League-adjusted, his goal threat is 94 against a top-five striker average of 88, his aerial ability 72 against 58 and his ball carrying 79 against 67. He links play too: chance creation is 86 against 80."
+    ],
+    "verdict": [
+     "He rates higher than 75% of top-five strikers, and he is the youngest striker on the list. A more rounded forward than Lankshear, at €2.2m."
+    ],
+    "against": "The Eliteserien is one of the weaker leagues in the twelve (strength factor 0.62), and 11 goals from 8.1 xG is above his chances. He is dispossessed 2.4 times per 90, and his progressive passing is 58 against 74."
+   },
+   {
+    "key": "ss1413197",
+    "kicker": "Centre-back · ball-player",
+    "title": "A ball-playing centre-back with clean hands on the ball",
+    "why": [
+     "Taras Mykhavko beats the top-five centre-back average on all seven radar skills we have data for. His ball security is 95 against 62 and his progressive passing 96 against 82, with a 91% pass completion for Dynamo Kyiv.",
+     "He creates more than most centre-backs too: 0.79 key passes per 90 and a chance-creation rating of 92 against 81. Last season he played 1,903 minutes for Dynamo and scored 5 goals."
+    ],
+    "verdict": [
+     "He rates higher than 73% of top-five centre-backs. That ranks him last of the twelve because the top-five centre-back bar is high, but his profile has no weak radar skill. At €10m he is priced like it."
+    ],
+    "against": "He has 798 minutes this season, and there is no ball-carrying data for him, so the picture is incomplete. His discipline rating is 31 against an average of 51, and the Ukrainian league's strength factor is 0.65."
+   }
   ]
  }
 }
