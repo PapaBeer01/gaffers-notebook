@@ -1,5 +1,7 @@
 [build]
   publish = "."
+  # adds the GoatCounter visit counter to the page at deploy time (skipped if the page already has it)
+  command = "grep -q goatcounter index.html || sed -i 's|</body></html>|<script data-goatcounter=\"https://papabeer.goatcounter.com/count\" async src=\"//gc.zgo.at/count.js\"></script></body></html>|' index.html"
 
 [[headers]]
   for = "/*"
