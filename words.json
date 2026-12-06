@@ -920,51 +920,69 @@
  "cover": {
   "kicker": "Issue 1 · Season recap",
   "title": "Four months in: Yamal rules, Paderborn defy their budget, United can't finish",
-  "dek": "The first Gaffer's Notebook looks back over the season so far: the best XI in the top five leagues and the best XI everywhere else, the players finishing far above their chances, the clubs punching above their squad values, the bargains, the busts, and the €3m winger who plays like Lamine Yamal. From issue 2 we go weekly, with a bigger round-up at the end of every month."
+  "dek": "The first Gaffer's Notebook looks back over the season to the end of November. Inside: a full breakdown of our Player of the Season so far, the best XI in the top five leagues and the best XI everywhere else, the players finishing far above their chances, the clubs punching above their squad values, the bargains and the busts, and the €3m winger whose game looks most like Lamine Yamal's. Tap any player, dot or sticker to dig in. From issue 2 we go weekly, with a bigger round-up at the end of every month."
  },
  "xi": {
-  "title": "Lamine Yamal is our Player of the Season so far",
-  "intro": "Twelve goals and eleven assists in 1,237 minutes, a 97.9 rating as an inside forward, and the most progressive carries per 90 in the top five leagues. Below, the best XI from the top five leagues and the best XI from everywhere else, each player in his best role.",
-  "potw": "From issue 2 the Gaffer's Notebook comes out every Monday with a Player and Team of the Week, and the last issue of each month adds a full monthly round-up with Player of the Month. The desk now keeps a weekly snapshot so each player's week can be measured from the change in his numbers."
+  "title": "The best XIs of the season so far",
+  "intro": "Each player is placed in his best role, scored 0 to 100 against everyone at his position worldwide and adjusted for league strength. Minimum 900 minutes. The sticker with the yellow ring is our Player of the Season.",
+  "potw": "From issue 2 the Gaffer's Notebook comes out every Monday with a Player and Team of the Week, and the last issue of each month adds a full monthly round-up with Player of the Month. The desk now keeps a weekly snapshot so each player's week can be measured from the change in his numbers.",
+  "showWeek": false
  },
  "finishing": {
   "title": "Felix Nmecha has scored 6 from 1.6 expected, and he is a holding midfielder",
   "intro": "Every dot is a top-five-league player with at least two expected goals or three goals. Above the line he is scoring more than his chances deserve; below it, fewer. Karim Adeyemi has 2 goals from 6.4 expected, the worst gap in the top five leagues.",
   "creatorsTitle": "Creators: Javi Hernández, 38, has 7 assists from 1.7 expected",
-  "creatorsNote": "Assists depend on team-mates finishing. Julian Ryerson has created 3.3 expected assists and has none to show for it."
+  "creatorsNote": "Assists depend on team-mates finishing, so expected assists (xA) are the fairer measure of the pass itself. Javi Hernández, 38, has 7 assists from 1.7 expected. Harry Kane has 8 from 2.9. At the other end, Julian Ryerson has created 3.3 expected assists and has none to show for it, and Fulham's Alex Iwobi has 3.0 and none.",
+  "more": "Finishing runs hot and cold. After 15 games a player three or four goals above his expected total is usually on a good run, and a big minus is more often bad luck than bad feet. Look at the two biggest scorers in Spain: Raphinha has 15 non-penalty goals from 12.4 expected, while Kylian Mbappé has 11 from 12.3. Both take huge chances; only one is beating them."
  },
  "teams": {
   "title": "Paderborn, Frosinone and Marseille play far above their squad values",
-  "intro": "Each dot is a top-five-league club: squad value along the bottom, how well its players perform up the side. The line is what that money usually buys. Hamburger SV are 13.3 points below it, the worst in the top five leagues.",
+  "intro": "Each dot is a top-five-league club: squad value along the bottom (market value on a log scale, 0 to 100), how well its players perform up the side. The dashed line is what that money usually buys.",
   "hotTitle": "Finishing: Lazio are 9 goals above expected, Manchester United 9.6 below",
   "elsewhereTitle": "Beyond the top five",
-  "elsewhere": "Stockport County of League One rate 82 on performance with a squad value of 20.6, the biggest over-achiever among the leagues we rate as strong. In the Championship, Burnley, Wrexham and Bristol City all sit 13 to 17 points below what their squads should deliver."
+  "elsewhere": "Stockport County of League One rate 82 on performance with a squad value of 20.6, the biggest over-achiever among the leagues we rate as strong. In the Championship, Burnley, Wrexham and Bristol City all sit 13 to 17 points below what their squads should deliver.",
+  "more": "The line is fitted on 96 top-five-league clubs with complete data. On average, every 10 points of squad value buys about 2.4 points of player performance. Paderborn sit 11.7 points above the line, Frosinone 8.5, Marseille and Lazio 8.2, Real Betis 7.1 and Como 7.0. Below it: Hamburger SV (13.4 under), Borussia Mönchengladbach (9.7), Genoa (8.9), Crystal Palace (8.1) and Sunderland (8.0). Tap a league to see only its clubs."
  },
  "watch": {
   "title": "Ones to watch, at every level of the game",
-  "intro": "Players aged 23 or under with at least 600 minutes, ranked on their league-adjusted best-role score, two per position at most. Tap a level to switch.",
+  "intro": "Players aged 23 or under with at least 600 minutes, ranked on their league-adjusted best-role score, two per position at most. The green shape on each card is the player; the dashed outline is the median top-five-league player in his position. Tap a card for the full profile.",
   "levels": {
    "top": "Top five leagues",
    "mid": "Strong leagues",
    "low": "Lower leagues"
   },
-  "pick": "Adrián Niño of Málaga rates 96.0 as a poacher and is valued at €0.5m. Massire Sylla, a 21-year-old centre-back at Union Saint-Gilloise, rates 96.9 at €0.8m."
+  "pick": "Adrián Niño of Málaga rates 96.0 as a poacher and is valued at €0.5m. Massire Sylla, a 21-year-old centre-back at Union Saint-Gilloise, rates 96.9 at €0.8m.",
+  "levelNotes": {
+   "top": "Premier League, La Liga, Serie A, Bundesliga, Ligue 1.",
+   "mid": "Leagues with a strength factor of 0.60 or more, such as Portugal, Belgium, the Netherlands, Brazil, MLS and the Saudi Pro League.",
+   "low": "Everything below that, from Ligue 3 to Norway's second tier. Scores are league-adjusted, so a 95 here is not a 95 in the Premier League, but it does mean the player is dominating his level."
+  }
  },
  "value": {
   "title": "Ángel Pérez costs €3m and outscores Barella and Rice",
   "intro": "Top-five-league outfield players with 900+ minutes. The curve is the score that a given market value usually buys. Far above it are the bargains; far below it, the players being paid for something they are not doing this season.",
   "bargainsTitle": "Bargains",
   "priceyTitle": "Overpriced this season",
-  "restTitle": "Bargain bin, outside the top five"
+  "restTitle": "Bargain bin, outside the top five",
+  "more": "Across the top five leagues, doubling a player's market value buys only about 1.4 points of score on average: the curve expects 78 from a €1m player, 82.7 from a €10m player and 87.5 from a €100m player. That flat curve is why the bargains stand out. Yuri Berchiche, 36, rates 96.3 at €1m, 18.3 points above expectation. Adam Wharton, valued at €70m, rates 66.8, nearly 20 points below."
  },
  "twins": {
   "title": "Same game, a fraction of the price",
-  "intro": "For one star at each position we found the closest match on league-adjusted skills among players valued at €8m or less in smaller leagues. The shapes are close enough to argue about.",
-  "lead": "Lamine Yamal is valued at €200m. Among players valued at €8m or less outside the top five leagues, the closest match to his skill profile is Ro-Zangelo Daal of AZ, 22, valued at €3m."
+  "intro": "For one star at each position we looked for the closest match on league-adjusted skills among players valued at €8m or less outside the top five leagues. The radar overlays the two; the bars below show exactly where the cheaper player falls short and where he is better. Tap either player for his full card.",
+  "lead": "",
+  "notes": {
+   "Lamine Yamal": "Ro-Zangelo Daal of AZ is the closest match to Yamal's shape at €3m, valued at 1.5% of Yamal. He is close on finishing (92 to 88), dribbling (95 to 93) and carrying (97 to 100), and he protects the ball far better (69 to 41). The gaps are in volume: Yamal is clearly ahead on shooting (97 to 86), goal threat (100 to 90), off-ball movement (100 to 89) and progressive passing (95 to 84). Daal's scores already allow for the Eredivisie being weaker (factor 0.70), so this is a like-for-like comparison.",
+   "Raphinha": "Antoine Griezmann, 35, at Orlando City is the closest match to Raphinha among cheap players outside the top five leagues. He passes forward better (98 to 91), finishes slightly better (81 to 75) and wins the ball more (77 to 68). Raphinha's edge is movement and running: off-ball movement 92 to 55, carrying 92 to 68, dribbling 94 to 80.",
+   "Morgan Rogers": "Santiago Moreno of FC Dallas creates slightly more than Rogers (chance creation 94 to 88), crosses better (75 to 57) and wins the ball back more (79 to 66). Rogers is the far better finisher (73 to 39) and runner (off-ball movement 96 to 75, carrying 96 to 84). At €3m against €90m, Moreno is the creator without the goals.",
+   "Nicolò Barella": "Filippo Grosso, 20, plays in Serie C for Crotone and is valued at €0.54m. His attacking shape is remarkably close to Barella's: shooting 93 to 95, crossing 95 to 97, carrying 94 to 98, chance creation 94 to 99. The gaps are off the ball: ball winning 60 to 83, off-ball movement 78 to 95, ball security 48 to 66. Serie C carries a league factor of 0.56, already applied.",
+   "Declan Rice": "Melle Meulensteen of Go Ahead Eagles is the most attacking version of Rice's profile: more goal threat (93 to 76), shooting (95 to 87) and aerial ability (94 to 87). Rice is a different class in what makes him Rice: ball winning 94 to 60, progressive passing 99 to 82, crossing 97 to 76, ball security 92 to 73. The overall scores reflect it: 95.8 against 76.0.",
+   "Luka Vušković": "Evgeniy Morozov of Lokomotiv Moscow, 25, valued at €4m, matches Vušković's defending (box defending 95 to 99, ball winning 96 to 97) and creates far more from the back (chance creation 100 to 72, dribbling 88 to 72). Vušković is the bigger threat in both boxes: goal threat 98 to 83, aerial ability 98 to 90.",
+   "Marc Cucurella": "Sergio Camacho of UD Logroñés (Spain's third tier) is the closest cheap match to Cucurella, but this is the loosest pairing: an average gap of 19 points per skill and an overall score of 75.7 against 97.9. Cucurella's mix of progressive passing (97) and ball winning (99) from full-back is rare at any price."
+  }
  },
  "kings": {
   "title": "Stat kings",
-  "intro": "Leaders per 90 minutes in the top five leagues, 900+ minutes."
+  "intro": "Leaders per 90 minutes in the top five leagues, minimum 900 minutes. The small figure under each name is his season total. Tap a player for his card."
  },
  "leagues": {
   "title": "The Belgian league is the strongest outside the top five and Brazil",
@@ -972,12 +990,41 @@
  },
  "ages": {
   "title": "21-year-olds score higher than any other age",
-  "intro": "Average score by age, top-five-league outfield players with 900+ minutes (ages with fewer than 10 players are faded). Below: the teenagers playing the most, and the best players aged 33 or over."
+  "intro": "Average score by age, top-five-league outfield players with 900+ minutes. Dot size shows how many players are that age; faded dots have fewer than 10 players. Below: the teenagers playing the most, and the best players aged 33 or over."
  },
  "cards": {
   "title": "The referee's notebook",
   "intro": "Most cards per 90 minutes, top five leagues, 900+ minutes. A red counts as two."
  },
  "method": "Scores are Deep Scout's league-adjusted best-role ratings (0 to 100, percentile against the same position worldwide). Team scores are half player performance and half squad value. Expected lines are fitted on this season's data. Season data: Sofascore and FotMob for 2026/27, market values from Transfermarkt. Results: FotMob. For personal use only.",
- "label": "Season recap: August to 30 November 2026"
+ "label": "Season recap: August to 30 November 2026",
+ "pots": {
+  "key": "fblamine yamal_2007",
+  "title": "Lamine Yamal: 23 goal involvements in 1,237 minutes, and nobody in the top five leagues is close",
+  "why": [
+   "Four months in, the most productive attacker in Europe's top five leagues is a 19-year-old. Lamine Yamal has 12 goals and 11 assists for Barcelona in 1,237 minutes. That is 1.60 non-penalty goals and assists every 90 minutes, the highest of the 389 outfield players in the top five leagues with at least 900 minutes. His team-mate Raphinha is second on 1.50.",
+   "He does not get there by living off one skill. Among the 51 top-five-league wingers with 900+ minutes he ranks first for non-penalty goals per 90 (0.80, the median winger manages 0.15), first for shots (5.9 against 1.7), first for assists (0.80) and expected assists (0.44), first for progressive carries (9.1 against 2.5) and first for touches in the opposition box (11.1 against 3.5). He is second for key passes, behind Alex Baena by 0.04 a game, and second for successful dribbles, behind Real Madrid's Yan Diomande by 0.05.",
+   "Put simply: he carries the ball further up the pitch than any winger in the top five leagues, finishes the move himself more often than any of them, and when he doesn't shoot he still creates more than any of them."
+  ],
+  "radarTitle": "Off the chart where it matters",
+  "radarNote": "Eight core skills, as league-adjusted percentiles against every winger worldwide. The dashed outline is the median top-five-league winger; the blue shape is the top 10%. Yamal sits at or beyond the top-10% line on goal threat, chance creation, ball carrying and dribbling.",
+  "barsTitle": "Every number, against every winger",
+  "barsNote": "Percentile against wingers worldwide (league-adjusted). The tick marks the 50th percentile. Under each bar: his value per 90, the median top-five-league winger and the top-10% mark. Tap a category.",
+  "explorerTitle": "Find him on the map",
+  "explorerNote": "Every top-five-league winger with 900+ minutes. Start with non-penalty xG against progressive carries, then change the axes to test him on anything. Yamal is highlighted; search for anyone else.",
+  "contTitle": "The other contenders",
+  "contNote": "The ten highest-rated outfield players in the top five leagues plus the six with the most goals and assists. Tap a column to sort, tap a row for the card.",
+  "lastTitle": "Better than last season, by a distance",
+  "lastNote": "Last season's numbers are basic FBref data (goals, assists, minutes), so only those three are compared.",
+  "verdict": [
+   "The case against him is narrow but real. He is finishing above his chances: 11 non-penalty goals from 7.3 expected, and 11 assists from 6.0 expected. Some of that will come back down. Even at expected values, though, his 0.97 expected goals plus assists per 90 would still be the best of any winger in the top five leagues.",
+   "On chance quality alone he is third, not first. Raphinha (1.26 expected goals plus assists per 90) and Kylian Mbappé (1.05) get into better shooting positions than Yamal (0.97). Raphinha's 19 goals include penalties, though, and neither striker carries or creates on Yamal's scale.",
+   "Off the ball the picture is mixed. On our league-adjusted ball-winning skill he rates 96 against wingers worldwide, but among top-five-league wingers his raw tackles plus interceptions (2.3 per 90) and ball recoveries (3.9) sit right on the median, and his pass completion (79%) is 30th of 51. He also gives the ball away a lot, which is the price of trying 8 take-ons a game: ball security (41) is the one weak spot on his radar, alongside aerial duels, which he barely contests.",
+   "Two centre-backs, James Hill and Luka Vušković, rate a fraction higher on our 0 to 100 scale (98.1 against 97.9). Scores near the top of a percentile scale bunch together, so we let output break the tie: Yamal leads the top five leagues in goal involvements per 90 and in six of the eight winger categories listed above. Last season he managed 22 goals and 15 assists in 3,136 minutes, or 1.06 per 90. This season it is 1.67."
+  ]
+ },
+ "explorer": {
+  "title": "Pick any two numbers and see who stands out",
+  "intro": "Every top-five-league player with 900+ minutes, per 90 minutes. Choose a position and two stats; the dashed lines are the medians, so the top-right corner is where players do a lot of both. The six furthest into that corner are labelled. Tap any dot for the player, or search by name."
+ }
 }
