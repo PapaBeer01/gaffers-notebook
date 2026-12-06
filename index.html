@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<html lang="en"><head><meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Gaffer's Notebook</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
@@ -80,7 +81,7 @@ input[type=search]{width:min(100%,260px)}
 @media(max-width:440px){.stk{width:64px;padding:4px 3px}.stk .sc{font-size:18px}.stk .nm{font-size:11px}.stk .tm{display:none}}
 </style>
 <header class="mast"><div class="logo">THE <span>GAFFER'S</span> NOTEBOOK</div><div class="meta" id="mmeta">Loading…</div></header>
-<nav class="snav" aria-label="Sections"><div><a href="#s-cover">Cover</a><a href="#s-pots">Player of the Season</a><a href="#s-week">Last week</a><a href="#s-finish">Finishing</a><a href="#s-teams">Teams</a><a href="#s-watch">Ones to watch</a><a href="#s-value">Value</a><a href="#s-twins">Twins</a><a href="#s-explore">Explorer</a><a href="#s-kings">Stat kings</a><a href="#s-leagues">Leagues</a><a href="#s-ages">Ages</a></div></nav>
+<nav class="snav" aria-label="Sections"><div><a href="#s-cover">Cover</a><a href="#s-pots">Player of the Season</a><a href="#s-week">Last week</a><a href="#s-finish">Finishing</a><a href="#s-teams">Teams</a><a href="#s-watch">Ones to watch</a><a href="#s-break">Breakthrough</a><a href="#s-value">Value</a><a href="#s-twins">Twins</a><a href="#s-explore">Explorer</a><a href="#s-kings">Stat kings</a><a href="#s-leagues">Leagues</a><a href="#s-ages">Ages</a></div></nav>
 <section class="band" id="s-cover"><div class="wrap cover">
  <div class="ca"><span class="kick" id="ckick">Issue</span><h1 id="ctitle">Loading the issue</h1><p class="lede" id="cdek"></p>
   <div class="facts" id="facts"></div></div>
@@ -180,11 +181,25 @@ input[type=search]{width:min(100%,260px)}
 .pc .top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
 .pc .sc{font:30px/1 Anton,Impact,sans-serif;background:var(--sun);color:#0d1410;border-radius:8px;padding:4px 8px}
 .pc .nm{font-weight:800;line-height:1.2}.pc .sub{font-size:13px;color:var(--mute)}
+.btk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0 18px}
+.btk div{background:var(--card);border:2px solid var(--ink);border-radius:12px;padding:10px}.btk b{display:block;font:34px/1 Anton,Impact,sans-serif;color:var(--good)}.btk span{font-size:13px;color:var(--mute)}
+.pc .gap{display:inline-block;background:var(--good);color:#0d1410;font-weight:800;font-size:12px;border-radius:999px;padding:2px 8px}.pc .fd{display:inline-block;border:1.5px solid var(--sun);color:var(--sun);font-weight:800;font-size:11px;border-radius:999px;padding:1px 7px;margin-left:4px}
+.pc .btu{font-size:12px;color:var(--ink);line-height:1.35}
 .pc svg{width:100%;height:150px}.pc svg text{font-size:11px}
 </style>
 <section class="band" id="s-watch"><div class="wrap">
  <h2 id="watitle"></h2><div class="body"><p class="lede" id="waintro"></p></div>
  <div class="tabs" id="watabs"></div><p class="small" id="walv"></p><div class="cards" id="wacards"></div><div class="body" style="margin-top:18px"><p id="wapick"></p></div>
+</div></section>
+
+<section class="band" id="s-break" style="background:color-mix(in srgb,var(--good) 8%,var(--bg))"><div class="wrap">
+ <h2 id="bttitle"></h2><div class="body"><p class="lede" id="btintro"></p></div>
+ <div class="btk" id="btk"></div>
+ <div class="tabs" id="bttabs"></div><div class="cards" id="btcards"></div>
+ <h3 id="btctitle" style="margin-top:26px"></h3>
+ <div class="ctl"><label>Find a player<input type="search" id="btq" list="btql" placeholder="Type a name"></label><datalist id="btql"></datalist></div>
+ <div class="fig" id="btscatter" style="height:400px"><svg></svg><div class="tip"></div></div><p class="hint" id="btnote"></p>
+ <div class="body" id="btmore" style="margin-top:14px"></div>
 </div></section>
 
 <section class="band alt" id="s-value"><div class="wrap">
@@ -261,6 +276,7 @@ input[type=search]{width:min(100%,260px)}
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Player card"><div class="in"><button class="x" id="sx" aria-label="Close">✕</button><div id="sbody"></div></div></div>
 
 <div id="desk" hidden style="position:fixed;inset:0;background:var(--bg);z-index:40;padding:40px 20px"><div style="max-width:640px;margin:0 auto"><h2>The Gaffer's data desk</h2><p>Reads this season's Deep Scout files, works out the numbers for the issue and saves them. Keep this page open until it says done (about 50 MB).</p><div class="bar" style="height:14px"><i id="dpb" style="left:0;width:0;background:var(--pitch)"></i></div><p id="dst" style="font-weight:700;margin-top:10px">Starting…</p><p id="ddet"></p></div></div>
+
 
 <script>
 {
@@ -438,6 +454,23 @@ function render(){
    $('#wacards').innerHTML=(R.watch[lv]||[]).map(reg).map((p,i)=>`<button class="pc" data-k="${esc(p.k)}"><div class="top"><span><div class="nm">${esc(p.n)}</div><div class="sub">${esc(p.a)}, ${esc(p.t)}</div><div class="sub">${esc(SL(p.l))}</div></span><span class="sc">${Math.round(p.s)}</span></div><svg data-w="${i}" aria-hidden="true"></svg><div class="sub">${esc(p.r)} · ${fmtM(p.mv)} · ${p.m.toLocaleString()} min</div><div class="sub" style="color:var(--sun)">Open card</div></button>`).join('');
    $('#wacards').querySelectorAll('svg[data-w]').forEach(s=>{const p=R.watch[lv][+s.dataset.w];const W0=s.clientWidth||190;s.setAttribute('viewBox',`0 0 ${W0} 150`);s.innerHTML=radar([[(R.bench[p.p]||{}).sk||[],'var(--mute)',.03,1],[p.sk,'var(--good)',.35]],W0,150,p.p==='GK'?RADGK:RAD,true)})};
   $('#watabs').onclick=e=>{const b=e.target.closest('[data-lv]');if(b){lv=b.dataset.lv;dW()}};dW()});
+ sec(()=>{const b=w.breakthrough,A=R.breakthrough;if(!b||!A){$('#s-break').hidden=true;$$('.snav a[href="#s-break"]').forEach(a=>a.hidden=true);return}
+  set('#bttitle',b.title);set('#btintro',b.intro);set('#btctitle',b.chartTitle);set('#btnote',b.chartNote);paras('#btmore',b.more);
+  const S=R.btStats||{};$('#btk').innerHTML=[[S.pool?.toLocaleString(),'U21s outside the top five with 600+ minutes'],[S.above,'match or beat the top-five average for their position'],[S.leagues,'leagues they play in']].map(x=>`<div><b>${x[0]??'n/a'}</b><span>${esc(x[1])}</span></div>`).join('');
+  const G={all:'All',def:'Defence',mid:'Midfield',att:'Attack'},GP={def:['GK','CB','FB'],mid:['DM','CM','AM'],att:['W','ST']};let g='all';
+  const dB=()=>{$('#bttabs').innerHTML=Object.entries(G).map(([k,v])=>`<button class="tab" data-g="${k}" aria-pressed="${k===g}">${v}</button>`).join('');
+   const L=A.filter(p=>g==='all'||GP[g].includes(p.p)).map(reg);
+   $('#btcards').innerHTML=L.length?L.map((p,i)=>`<button class="pc" data-k="${esc(p.k)}"><div class="top"><span><div class="nm">${esc(p.n)}</div><div class="sub">${esc(p.a)}, ${esc(PN[p.p]||p.p)}</div><div class="sub">${esc(p.t)} · ${esc(SL(p.l))}</div></span><span class="sc">${Math.round(p.s)}</span></div><div><span class="gap">${fsig(p.gap)} vs top-five average</span>${p.fd?'<span class="fd">Feeder side</span>':''}</div><div class="btu">Scores higher than <b>${p.pct}%</b> of top-five-league ${esc((PN[p.p]||p.p).toLowerCase())}s</div><svg data-b="${A.indexOf(p)}" aria-hidden="true"></svg><div class="btu">Above the average on <b>${p.ah} of ${p.an}</b> skills${p.up&&p.up.length?': '+p.up.map(u=>esc(u[0])+' (+'+u[1]+')').join(', '):''}</div><div class="sub">${esc(p.r)} · ${fmtM(p.mv)} · ${p.m.toLocaleString()} min</div><div class="sub" style="color:var(--sun)">Open card</div></button>`).join(''):'<p class="small">No one in this group clears the bar yet.</p>';
+   $('#btcards').querySelectorAll('svg[data-b]').forEach(s=>{const p=A[+s.dataset.b];const W0=s.clientWidth||190;s.setAttribute('viewBox',`0 0 ${W0} 150`);s.innerHTML=radar([[(R.t5avg[p.p]||{}).sk||[],'var(--mute)',.03,1],[p.sk,'var(--good)',.35]],W0,150,p.p==='GK'?RADGK:RAD,true)})};
+  $('#bttabs').onclick=e=>{const t=e.target.closest('[data-g]');if(t){g=t.dataset.g;dB()}};dB();
+  const P=(R.btScatter||[]).filter(p=>p[4]!=='GK');$('#btql').innerHTML=P.map(p=>`<option value="${esc(p[1])}">`).join('');let q='';
+  const top=new Set(A.slice(0,6).map(p=>p.k));
+  const d=fig('#btscatter',(svg,W0,H,tip)=>{const xs=P.map(p=>p[8]).filter(v=>v!=null),ys=P.map(p=>p[6]);if(!xs.length)return;
+   const x0=Math.floor(Math.min(...xs)*20)/20,x1=Math.ceil(Math.max(...xs)*20)/20,y0=Math.floor(Math.min(...ys)/5)*5,y1=Math.ceil((Math.max(5,...ys)+4)/5)*5;
+   scatter(svg,W0,H,tip,{x0,x1,y0,y1,xt:ticks(x0,x1,5),yt:ticks(y0,y1,6),xf:v=>'×'+v.toFixed(2),yf:v=>v>0?'+'+v:v,xl:'League strength factor (top five ≈ 0.9 to 1)',yl:'Score vs top-five average',
+    line:[[x0,0],[x1,0]],hl:()=>{const m=q&&P.find(p=>p[1].toLowerCase()===q);return m?m[0]:null},
+    pts:P.filter(p=>p[8]!=null).map(p=>({id:p[0],k:p[0],x:p[8],y:p[6],r:2.5+Math.min(3.5,p[7]/600),c:p[9]===1?'var(--good)':null,op:p[9]===-1?.25:p[9]===1?.9:.5,name:p[1],sub:` · ${p[5]}, ${PN[p[4]]||p[4]}, ${p[2]} · ${SL(p[3])} · ${fsig(p[6])} vs average · ${p[7].toLocaleString()} min${p[9]===-1?' · limited data':''}`,lab:top.has(p[0])?sn(p[1]):null}))})});
+  $('#btq').oninput=e=>{q=e.target.value.trim().toLowerCase();d&&d()}});
  sec(()=>{set('#vtitle',w.value.title);set('#vintro',w.value.intro);set('#vmore',w.value.more);set('#vb',w.value.bargainsTitle);set('#vp',w.value.priceyTitle);set('#vr',w.value.restTitle);
   [...R.bargainsTop,...R.pricey,...R.bargainsRest].forEach(reg);const bg=new Set(R.bargainsTop.slice(0,5).map(p=>p.n)),pr=new Set(R.pricey.slice(0,4).map(p=>p.n)),star=new Set(['Lamine Yamal','Erling Haaland','Kylian Mbappé','Declan Rice']);
   const kOf={};R.explorer.forEach(r=>kOf[r[1]+'|'+r[2]]=r[0]);let hl=null;
@@ -497,7 +530,7 @@ async function desk(){$('#desk').hidden=false;const st=$('#dst'),pb=$('#dpb');
  const F=['meta.json','teams.json','s_2026-27.json','s_2026-27_w.json','s_2026-27_w2.json','s_2025-26.json'];let got=0,TOT=52e6;
  const ld=async f=>{const r=await fetch(f);if(!r.ok)throw new Error(f+' '+r.status);const rd=r.body.getReader(),ch=[];let n=0;for(;;){const{done,value}=await rd.read();if(done)break;ch.push(value);n+=value.length;got+=value.length;pb.style.width=Math.min(100,100*got/TOT)+'%';st.textContent=`Loading data: ${(got/1048576).toFixed(1)} MB`}const b=new Uint8Array(n);let o=0;for(const c of ch){b.set(c,o);o+=c.length}return JSON.parse(new TextDecoder().decode(b))};
  try{const J={};for(const f of F)J[f]=await ld(f);st.textContent='Crunching the numbers…';await new Promise(r=>setTimeout(r,30));
-  const snap=[];for(const f of ['prev_s_2026-27.json','prev_s_2026-27_w.json','prev_s_2026-27_w2.json']){try{const r=await fetch(f);if(r.ok)snap.push(...MS.expand(J['meta.json'],await r.json()))}catch(e){}}
+  const snap=[];if(!/nosnap/.test(location.hash))for(const f of ['prev_s_2026-27.json','prev_s_2026-27_w.json','prev_s_2026-27_w2.json']){try{const r=await fetch(f);if(r.ok)snap.push(...MS.expand(J['meta.json'],await r.json()))}catch(e){}}
   const M=J['meta.json'],cur=['s_2026-27.json','s_2026-27_w.json','s_2026-27_w2.json'].flatMap(f=>MS.expand(M,J[f])),out=MS.build(M,J['teams.json'],cur,MS.expand(M,J['s_2025-26.json']),{built:new Date().toString(),snap});
   const s=JSON.stringify(out);$('#ddet').textContent=`${cur.length.toLocaleString()} player rows read; report ${(s.length/1024).toFixed(0)} KB.`;st.textContent='Saving for the Gaffer…';
   const db=await getDB();if(!db){st.textContent='Could not save: open this page signed in to Claude.';return}
@@ -506,9 +539,9 @@ async function desk(){$('#desk').hidden=false;const st=$('#dst'),pb=$('#dpb');
   await db.doc('report/meta').set({n:parts.length,bytes:s.length,built:new Date().toString()});await exportReport(st)}
  catch(e){st.textContent='Something went wrong: '+String(e&&e.message||e)}}
 
-if(location.hash==='#desk'&&typeof MS!=='undefined')desk();
+if(/^#desk/.test(location.hash)&&typeof MS!=='undefined')desk();
 else if(location.hash==='#export'){$('#desk').hidden=false;$('#dst').textContent='Exporting the report file…';exportReport($('#dst')).catch(e=>$('#dst').textContent='Export failed: '+String(e&&e.message||e))}
 else load();
 }
 </script>
-</body></html>
+<script data-goatcounter="https://papabeer.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body></html>

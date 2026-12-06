@@ -1026,5 +1026,17 @@
  "explorer": {
   "title": "Pick any two numbers and see who stands out",
   "intro": "Every top-five-league player with 900+ minutes, per 90 minutes. Choose a position and two stats; the dashed lines are the medians, so the top-right corner is where players do a lot of both. The six furthest into that corner are labelled. Tap any dot for the player, or search by name."
+ },
+ "breakthrough": {
+  "title": "The next breakthrough",
+  "intro": "Players aged 21 or under, playing outside the top five leagues, whose league-adjusted numbers already match or beat the average top-five-league player in their position. These are the names most likely to make the next big move.",
+  "chartTitle": "Every U21 we checked",
+  "chartNote": "Each dot is an outfield player aged 21 or under with 600+ minutes outside the top five, within 15 points of the top-five average for his position or above it. Higher means further above that average (the dashed line). Further right means a stronger league. Bigger dots have played more. Green dots clear the bar. Keepers are left out because their ratings run on a different scale. Tap any dot, or search by name.",
+  "more": [
+   "The bar is high on purpose. Of 2,772 players aged 21 or under with 600+ minutes outside the top five this season, 158 have a league-adjusted rating that matches or beats the top-five average for their position. They come from 54 leagues. Belgium's Pro League and MLS supply the most, 13 each, ahead of Denmark's Superliga with 10.",
+   "The most complete case is Gianluca Prestianni. Benfica's 20-year-old winger beats the top-five winger average on seven of the eight skills and rates higher than 88% of top-five wingers, with 7 goals and 4 assists in 1,020 minutes. Bruno Quiñonez at Vancouver (7 goals, 7 assists) and Taha Habroune at Columbus, who has already played 2,549 minutes in central midfield, are the MLS names to know.",
+   "For pure goals, look at Will Lankshear: 14 non-penalty goals in 1,213 Championship minutes for Middlesbrough, 1.04 per 90, from 11.9 non-penalty xG. Marcus Haagensen Reed, 18, has 11 for Aalesund in Norway. The youngest players over the bar are three 17-year-olds: Adri Mehmeti (New York Red Bulls), Cavan Sullivan (Philadelphia Union) and Axel Ostvold Aamodt (Stabæk, in Norway's second tier). Find them in the chart.",
+   "Goalkeepers make up 39 of the 158. Keeper ratings lean on save numbers, which swing a lot over a few hundred minutes, so the list shows only the best one: Diogo Ferreira, 19, of Benfica's B team in Liga Portugal 2. He rates higher than every top-five keeper, but on 810 minutes treat that as a flag to watch, not a verdict."
+  ]
  }
 }
