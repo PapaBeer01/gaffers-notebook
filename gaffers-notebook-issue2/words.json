@@ -1,0 +1,1672 @@
+{
+ "issue": 2,
+ "label": "Week of 4 to 13 December 2026",
+ "cover": {
+  "kicker": "Issue 2 · Week to 13 December",
+  "title": "Calvin Bassey and Manchester United: rarely beaten on the ground, light in the air",
+  "dek": "United are reported to want Fulham's left centre-back in January. We ran his numbers against the Premier League and against United's own defenders. Also inside: Monza's 2-0 win over Como, the week's results, and the season tables updated to 14 December."
+ },
+ "pots": {
+  "key": "fbcalvin bassey_1999",
+  "kicker": "Lead story · Transfer watch",
+  "noValue": true,
+  "compare": [
+   "fbcalvin bassey_1999",
+   "fbharry maguire_1993",
+   "fblisandro martinez_1998",
+   "fbleny yoro_2005",
+   "fbluke shaw_1995"
+  ],
+  "title": "Calvin Bassey is dribbled past 0.15 times per 90. United's Lisandro Martínez, 0.91",
+  "why": [
+   "Manchester United are reported to want a centre-back in January, and Calvin Bassey's name keeps coming up. The Daily Mail, as reported by Soccernet on 11 November, put him on a shortlist with Brentford's Nathan Collins and Everton's Jarrad Branthwaite, and The Telegraph has reported interest from Old Trafford. Fulham's answer, through head coach Álvaro Arbeloa, is that Bassey is not for sale in January and that a new contract is being worked on. ReadManUtd reported on 10 December that those contract talks are going well. Nothing is agreed.",
+   "On our numbers Bassey is a ball-playing left centre-back who scores 61.9, 29th of 36 Premier League centre-backs with 900 or more minutes. That overall figure hides two things he does very well. Against centre-backs worldwide, league-adjusted, he is in the 91st percentile for ball carrying, the 88th for ball winning and the 79th for progressive passing. He makes 16.6 progressive passes and 1.85 progressive carries per 90.",
+   "He is also very hard to get past: dribbled past 0.15 times per 90 in 1,260 Premier League minutes, against 0.45 for the median centre-back in our data."
+  ],
+  "radarTitle": "A carrier and a ball winner, light in the air",
+  "radarNote": "Eight core skills, as league-adjusted percentiles against every centre-back worldwide. The dashed outline is the median top-five-league centre-back; the blue shape is the top 10%. Bassey is past the top-10% line on ball carrying, level with it on dribbling, and well inside the median on aerial ability.",
+  "barsTitle": "Every number, against every centre-back",
+  "barsNote": "Percentile against centre-backs worldwide (league-adjusted). The tick marks the 50th percentile. Under each bar: his value per 90, the median top-five-league centre-back and the top-10% mark. It opens on defending; tap another category.",
+  "explorerTitle": "Find him on the map",
+  "explorerNote": "Every top-five-league centre-back with 900+ minutes. Try progressive passes across and aerial duels won up to see both sides of his game. Bassey is highlighted; search for anyone else.",
+  "contTitle": "Bassey against Manchester United's defenders",
+  "contNote": "Premier League minutes this season. Luke Shaw is listed as a full-back in our data. Tap a column to sort, tap a row for the card.",
+  "lastTitle": "Last season at Fulham",
+  "lastNote": "Last season's numbers are basic data (goals, assists, minutes), so only those three are compared.",
+  "verdict": [
+   "Lisandro Martínez, United's left-sided centre-back, scores 63.6 to Bassey's 61.9, in 793 Premier League minutes. Bassey carries the ball forward more (1.85 progressive carries per 90 to 1.36), passes forward as often (16.6 progressive passes to 16.3) and is dribbled past far less (0.15 to 0.91). Leny Yoro, who has played 636 minutes, is dribbled past 0.85 times per 90.",
+   "The weakness is in the air. Bassey wins 1.38 aerial duels per 90 and sits in the 36th percentile for aerial ability, with box defending in the 58th. Harry Maguire wins 3.73 aerials per 90 and scores 73.2, the highest of United's centre-backs. A Maguire and Bassey pairing would cover each other: Maguire in the air, Bassey on the ball and in space.",
+   "Discipline is the other mark against him: 28th percentile, with 0.31 yellow cards per 90.",
+   "Verdict: on this season's numbers Bassey would make United better on the ball and in one-on-one defending on the left, but he does not outscore Maguire and only matches Martínez overall. He looks like strong left-sided depth rather than a clear upgrade, and Fulham say he is not for sale in January."
+  ],
+  "nav": "Lead story",
+  "barsCat": "Defending"
+ },
+ "week": {
+  "title": "Monza 2-0 Como was the week's biggest upset: a 23-point gap on our scale",
+  "intro": "Paris Saint-Germain top our team rankings on 85.4, with Barcelona on 84.6. The biggest upset in the top five leagues was Monza 2-0 Como: Monza rate 54.8, Como 78.0. Manchester United beat Coventry City 3-1 and lost 2-1 at Crystal Palace. Fulham drew 2-2 at Everton and lost 2-0 at home to Brentford.",
+  "results": [
+   [
+    "Premier League",
+    "Chelsea",
+    "Liverpool",
+    3,
+    0
+   ],
+   [
+    "Premier League",
+    "AFC Bournemouth",
+    "Hull City",
+    0,
+    2
+   ],
+   [
+    "Premier League",
+    "Aston Villa",
+    "Crystal Palace",
+    3,
+    3
+   ],
+   [
+    "Premier League",
+    "Leeds United",
+    "Ipswich Town",
+    2,
+    1
+   ],
+   [
+    "Premier League",
+    "Manchester United",
+    "Coventry City",
+    3,
+    1
+   ],
+   [
+    "Premier League",
+    "Nottingham Forest",
+    "Brighton & Hove Albion",
+    0,
+    0
+   ],
+   [
+    "Premier League",
+    "Brentford",
+    "Manchester City",
+    1,
+    1
+   ],
+   [
+    "Premier League",
+    "Everton",
+    "Fulham",
+    2,
+    2
+   ],
+   [
+    "Premier League",
+    "Newcastle United",
+    "Sunderland",
+    0,
+    1
+   ],
+   [
+    "Premier League",
+    "Tottenham Hotspur",
+    "Arsenal",
+    1,
+    1
+   ],
+   [
+    "Premier League",
+    "Fulham",
+    "Brentford",
+    0,
+    2
+   ],
+   [
+    "Premier League",
+    "Ipswich Town",
+    "Newcastle United",
+    0,
+    3
+   ],
+   [
+    "Premier League",
+    "Liverpool",
+    "Leeds United",
+    0,
+    0
+   ],
+   [
+    "Premier League",
+    "Manchester City",
+    "Chelsea",
+    3,
+    3
+   ],
+   [
+    "Premier League",
+    "Arsenal",
+    "AFC Bournemouth",
+    4,
+    1
+   ],
+   [
+    "Premier League",
+    "Brighton & Hove Albion",
+    "Everton",
+    2,
+    1
+   ],
+   [
+    "Premier League",
+    "Sunderland",
+    "Nottingham Forest",
+    2,
+    2
+   ],
+   [
+    "Premier League",
+    "Coventry City",
+    "Aston Villa",
+    0,
+    6
+   ],
+   [
+    "Premier League",
+    "Crystal Palace",
+    "Manchester United",
+    2,
+    1
+   ],
+   [
+    "La Liga",
+    "Deportivo Alavés",
+    "Espanyol",
+    2,
+    2
+   ],
+   [
+    "La Liga",
+    "Racing Santander",
+    "Deportivo A Coruña",
+    1,
+    2
+   ],
+   [
+    "La Liga",
+    "Rayo Vallecano",
+    "Levante",
+    2,
+    1
+   ],
+   [
+    "La Liga",
+    "Villarreal",
+    "Real Sociedad",
+    3,
+    1
+   ],
+   [
+    "La Liga",
+    "Barcelona",
+    "Celta Vigo",
+    4,
+    1
+   ],
+   [
+    "La Liga",
+    "Osasuna",
+    "Elche",
+    2,
+    0
+   ],
+   [
+    "La Liga",
+    "Athletic Club",
+    "Real Madrid",
+    1,
+    1
+   ],
+   [
+    "La Liga",
+    "Getafe",
+    "Valencia",
+    0,
+    3
+   ],
+   [
+    "La Liga",
+    "Atlético Madrid",
+    "Real Betis",
+    5,
+    6
+   ],
+   [
+    "La Liga",
+    "Sevilla",
+    "Málaga",
+    6,
+    1
+   ],
+   [
+    "La Liga",
+    "Rayo Vallecano",
+    "Athletic Club",
+    0,
+    5
+   ],
+   [
+    "La Liga",
+    "Elche",
+    "Sevilla",
+    0,
+    0
+   ],
+   [
+    "La Liga",
+    "Levante",
+    "Deportivo Alavés",
+    3,
+    3
+   ],
+   [
+    "La Liga",
+    "Villarreal",
+    "Rayo Vallecano",
+    2,
+    0
+   ],
+   [
+    "La Liga",
+    "Málaga",
+    "Barcelona",
+    0,
+    6
+   ],
+   [
+    "La Liga",
+    "Real Betis",
+    "Racing Santander",
+    1,
+    1
+   ],
+   [
+    "La Liga",
+    "Atlético Madrid",
+    "Valencia",
+    2,
+    2
+   ],
+   [
+    "La Liga",
+    "Deportivo A Coruña",
+    "Athletic Club",
+    1,
+    1
+   ],
+   [
+    "La Liga",
+    "Real Sociedad",
+    "Getafe",
+    2,
+    0
+   ],
+   [
+    "La Liga",
+    "Real Madrid",
+    "Osasuna",
+    5,
+    0
+   ],
+   [
+    "Serie A",
+    "Bologna",
+    "Roma",
+    1,
+    0
+   ],
+   [
+    "Serie A",
+    "Monza",
+    "Como",
+    2,
+    0
+   ],
+   [
+    "Serie A",
+    "Frosinone",
+    "Inter",
+    4,
+    4
+   ],
+   [
+    "Serie A",
+    "Napoli",
+    "Lecce",
+    0,
+    1
+   ],
+   [
+    "Serie A",
+    "Genoa",
+    "Torino",
+    2,
+    2
+   ],
+   [
+    "Serie A",
+    "Lazio",
+    "Atalanta",
+    2,
+    2
+   ],
+   [
+    "Serie A",
+    "Juventus",
+    "Udinese",
+    4,
+    0
+   ],
+   [
+    "Serie A",
+    "Milan",
+    "Parma",
+    1,
+    0
+   ],
+   [
+    "Serie A",
+    "Venezia",
+    "Sassuolo",
+    2,
+    1
+   ],
+   [
+    "Serie A",
+    "Fiorentina",
+    "Cagliari",
+    3,
+    1
+   ],
+   [
+    "Serie A",
+    "Udinese",
+    "Frosinone",
+    2,
+    3
+   ],
+   [
+    "Serie A",
+    "Cagliari",
+    "Venezia",
+    0,
+    0
+   ],
+   [
+    "Serie A",
+    "Lecce",
+    "Sassuolo",
+    0,
+    1
+   ],
+   [
+    "Serie A",
+    "Como",
+    "Bologna",
+    2,
+    1
+   ],
+   [
+    "Serie A",
+    "Lazio",
+    "Roma",
+    2,
+    1
+   ],
+   [
+    "Serie A",
+    "Inter",
+    "Torino",
+    3,
+    3
+   ],
+   [
+    "Serie A",
+    "Parma",
+    "Fiorentina",
+    1,
+    0
+   ],
+   [
+    "Serie A",
+    "Napoli",
+    "Milan",
+    1,
+    1
+   ],
+   [
+    "Bundesliga",
+    "Bayern München",
+    "Paderborn",
+    1,
+    0
+   ],
+   [
+    "Bundesliga",
+    "Augsburg",
+    "1. FC Köln",
+    2,
+    0
+   ],
+   [
+    "Bundesliga",
+    "Bayer Leverkusen",
+    "Borussia Mönchengladbach",
+    3,
+    1
+   ],
+   [
+    "Bundesliga",
+    "Freiburg",
+    "Hoffenheim",
+    1,
+    1
+   ],
+   [
+    "Bundesliga",
+    "RB Leipzig",
+    "Mainz 05",
+    1,
+    3
+   ],
+   [
+    "Bundesliga",
+    "Union Berlin",
+    "Hamburger SV",
+    1,
+    2
+   ],
+   [
+    "Bundesliga",
+    "Eintracht Frankfurt",
+    "Werder Bremen",
+    2,
+    1
+   ],
+   [
+    "Bundesliga",
+    "Schalke 04",
+    "Borussia Dortmund",
+    0,
+    1
+   ],
+   [
+    "Bundesliga",
+    "Elversberg",
+    "VfB Stuttgart",
+    5,
+    2
+   ],
+   [
+    "Bundesliga",
+    "Hamburger SV",
+    "Schalke 04",
+    1,
+    3
+   ],
+   [
+    "Bundesliga",
+    "1. FC Köln",
+    "RB Leipzig",
+    4,
+    1
+   ],
+   [
+    "Bundesliga",
+    "Borussia Dortmund",
+    "Augsburg",
+    4,
+    2
+   ],
+   [
+    "Bundesliga",
+    "Paderborn",
+    "Elversberg",
+    1,
+    4
+   ],
+   [
+    "Bundesliga",
+    "VfB Stuttgart",
+    "Union Berlin",
+    2,
+    1
+   ],
+   [
+    "Bundesliga",
+    "Borussia Mönchengladbach",
+    "Eintracht Frankfurt",
+    2,
+    2
+   ],
+   [
+    "Bundesliga",
+    "Mainz 05",
+    "Freiburg",
+    1,
+    4
+   ],
+   [
+    "Bundesliga",
+    "Hoffenheim",
+    "Bayern München",
+    3,
+    1
+   ],
+   [
+    "Bundesliga",
+    "Werder Bremen",
+    "Bayer Leverkusen",
+    0,
+    3
+   ],
+   [
+    "Ligue 1",
+    "Toulouse",
+    "Paris Saint-Germain",
+    0,
+    2
+   ],
+   [
+    "Ligue 1",
+    "Lille",
+    "Auxerre",
+    1,
+    1
+   ],
+   [
+    "Ligue 1",
+    "Lens",
+    "Le Havre",
+    0,
+    1
+   ],
+   [
+    "Ligue 1",
+    "Monaco",
+    "Angers",
+    2,
+    1
+   ],
+   [
+    "Ligue 1",
+    "Paris FC",
+    "Le Mans",
+    0,
+    0
+   ],
+   [
+    "Ligue 1",
+    "Strasbourg",
+    "Lorient",
+    0,
+    2
+   ],
+   [
+    "Ligue 1",
+    "Troyes",
+    "Lyon",
+    1,
+    2
+   ],
+   [
+    "Ligue 1",
+    "Rennes",
+    "Brest",
+    4,
+    3
+   ],
+   [
+    "Ligue 1",
+    "Marseille",
+    "Nice",
+    1,
+    0
+   ],
+   [
+    "Ligue 1",
+    "Auxerre",
+    "Toulouse",
+    1,
+    1
+   ],
+   [
+    "Ligue 1",
+    "Paris Saint-Germain",
+    "Paris FC",
+    2,
+    0
+   ],
+   [
+    "Ligue 1",
+    "Angers",
+    "Strasbourg",
+    1,
+    0
+   ],
+   [
+    "Ligue 1",
+    "Brest",
+    "Troyes",
+    0,
+    1
+   ],
+   [
+    "Ligue 1",
+    "Le Havre",
+    "Le Mans",
+    2,
+    0
+   ],
+   [
+    "Ligue 1",
+    "Nice",
+    "Lens",
+    1,
+    2
+   ],
+   [
+    "Ligue 1",
+    "Lorient",
+    "Lille",
+    2,
+    0
+   ],
+   [
+    "Ligue 1",
+    "Rennes",
+    "Monaco",
+    4,
+    2
+   ],
+   [
+    "Ligue 1",
+    "Lyon",
+    "Marseille",
+    1,
+    2
+   ],
+   [
+    "Championship",
+    "Sheffield United",
+    "West Ham United",
+    1,
+    1
+   ],
+   [
+    "Championship",
+    "Bolton Wanderers",
+    "Blackburn Rovers",
+    3,
+    1
+   ],
+   [
+    "Championship",
+    "Bristol City",
+    "Swansea City",
+    2,
+    4
+   ],
+   [
+    "Championship",
+    "Middlesbrough",
+    "Derby County",
+    1,
+    1
+   ],
+   [
+    "Championship",
+    "Watford",
+    "Millwall",
+    1,
+    2
+   ],
+   [
+    "Championship",
+    "Cardiff City",
+    "Lincoln City",
+    3,
+    2
+   ],
+   [
+    "Championship",
+    "Charlton Athletic",
+    "Birmingham City",
+    2,
+    1
+   ],
+   [
+    "Championship",
+    "Norwich City",
+    "Wrexham",
+    1,
+    1
+   ],
+   [
+    "Championship",
+    "Portsmouth",
+    "West Bromwich Albion",
+    0,
+    2
+   ],
+   [
+    "Championship",
+    "Stoke City",
+    "Queens Park Rangers",
+    1,
+    0
+   ],
+   [
+    "Championship",
+    "Wolverhampton Wanderers",
+    "Southampton",
+    4,
+    1
+   ],
+   [
+    "Championship",
+    "Burnley",
+    "Preston North End",
+    1,
+    1
+   ],
+   [
+    "Championship",
+    "Blackburn Rovers",
+    "Norwich City",
+    2,
+    2
+   ],
+   [
+    "Championship",
+    "Millwall",
+    "Sheffield United",
+    2,
+    2
+   ],
+   [
+    "Championship",
+    "Queens Park Rangers",
+    "Wolverhampton Wanderers",
+    0,
+    1
+   ],
+   [
+    "Championship",
+    "Swansea City",
+    "Bolton Wanderers",
+    1,
+    2
+   ],
+   [
+    "Championship",
+    "West Bromwich Albion",
+    "Cardiff City",
+    1,
+    1
+   ],
+   [
+    "Championship",
+    "Wrexham",
+    "Charlton Athletic",
+    2,
+    0
+   ],
+   [
+    "Championship",
+    "Birmingham City",
+    "Watford",
+    3,
+    3
+   ],
+   [
+    "Championship",
+    "West Ham United",
+    "Middlesbrough",
+    0,
+    2
+   ],
+   [
+    "Championship",
+    "Derby County",
+    "Bristol City",
+    3,
+    0
+   ],
+   [
+    "Championship",
+    "Lincoln City",
+    "Stoke City",
+    2,
+    0
+   ],
+   [
+    "Championship",
+    "Preston North End",
+    "Portsmouth",
+    0,
+    1
+   ],
+   [
+    "Championship",
+    "Southampton",
+    "Burnley",
+    1,
+    1
+   ],
+   [
+    "Championship",
+    "Bolton Wanderers",
+    "Wrexham",
+    1,
+    0
+   ],
+   [
+    "Championship",
+    "Preston North End",
+    "Middlesbrough",
+    1,
+    3
+   ],
+   [
+    "Championship",
+    "Queens Park Rangers",
+    "Watford",
+    3,
+    2
+   ],
+   [
+    "Championship",
+    "Stoke City",
+    "West Bromwich Albion",
+    1,
+    0
+   ],
+   [
+    "Championship",
+    "Blackburn Rovers",
+    "Derby County",
+    0,
+    1
+   ],
+   [
+    "Championship",
+    "Cardiff City",
+    "Southampton",
+    4,
+    1
+   ],
+   [
+    "Championship",
+    "Charlton Athletic",
+    "Swansea City",
+    1,
+    1
+   ],
+   [
+    "Championship",
+    "Portsmouth",
+    "Birmingham City",
+    0,
+    1
+   ],
+   [
+    "Championship",
+    "Sheffield United",
+    "Burnley",
+    3,
+    0
+   ],
+   [
+    "Championship",
+    "West Ham United",
+    "Bristol City",
+    2,
+    0
+   ],
+   [
+    "Championship",
+    "Wolverhampton Wanderers",
+    "Millwall",
+    1,
+    1
+   ],
+   [
+    "Championship",
+    "Lincoln City",
+    "Norwich City",
+    2,
+    2
+   ],
+   [
+    "Eredivisie",
+    "Telstar",
+    "FC Groningen",
+    1,
+    1
+   ],
+   [
+    "Eredivisie",
+    "Willem II",
+    "Feyenoord",
+    1,
+    0
+   ],
+   [
+    "Eredivisie",
+    "Sparta Rotterdam",
+    "NEC Nijmegen",
+    0,
+    3
+   ],
+   [
+    "Eredivisie",
+    "AZ Alkmaar",
+    "PSV Eindhoven",
+    1,
+    2
+   ],
+   [
+    "Eredivisie",
+    "Fortuna Sittard",
+    "PEC Zwolle",
+    0,
+    0
+   ],
+   [
+    "Eredivisie",
+    "SC Heerenveen",
+    "Cambuur",
+    2,
+    1
+   ],
+   [
+    "Eredivisie",
+    "Ajax",
+    "FC Utrecht",
+    4,
+    0
+   ],
+   [
+    "Eredivisie",
+    "Go Ahead Eagles",
+    "FC Twente",
+    3,
+    2
+   ],
+   [
+    "Eredivisie",
+    "FC Utrecht",
+    "Fortuna Sittard",
+    1,
+    0
+   ],
+   [
+    "Eredivisie",
+    "SC Heerenveen",
+    "Go Ahead Eagles",
+    3,
+    0
+   ],
+   [
+    "Eredivisie",
+    "PEC Zwolle",
+    "Excelsior",
+    0,
+    2
+   ],
+   [
+    "Eredivisie",
+    "PSV Eindhoven",
+    "Telstar",
+    4,
+    1
+   ],
+   [
+    "Eredivisie",
+    "FC Groningen",
+    "Feyenoord",
+    6,
+    5
+   ],
+   [
+    "Eredivisie",
+    "Willem II",
+    "ADO Den Haag",
+    0,
+    0
+   ],
+   [
+    "Eredivisie",
+    "AZ Alkmaar",
+    "NEC Nijmegen",
+    0,
+    1
+   ],
+   [
+    "Eredivisie",
+    "Ajax",
+    "Cambuur",
+    2,
+    1
+   ],
+   [
+    "Liga Portugal",
+    "Sporting CP",
+    "Marítimo",
+    3,
+    2
+   ],
+   [
+    "Liga Portugal",
+    "Nacional",
+    "Benfica",
+    0,
+    4
+   ],
+   [
+    "Liga Portugal",
+    "Santa Clara",
+    "FC Porto",
+    2,
+    2
+   ],
+   [
+    "Liga Portugal",
+    "Braga",
+    "Arouca",
+    3,
+    2
+   ],
+   [
+    "Liga Portugal",
+    "Estrela da Amadora",
+    "Gil Vicente",
+    1,
+    0
+   ],
+   [
+    "Liga Portugal",
+    "Rio Ave",
+    "Casa Pia AC",
+    2,
+    2
+   ],
+   [
+    "Liga Portugal",
+    "Estoril",
+    "Vitória de Guimarães",
+    0,
+    0
+   ],
+   [
+    "Liga Portugal",
+    "Famalicão",
+    "Académico Viseu",
+    3,
+    1
+   ],
+   [
+    "Liga Portugal",
+    "Alverca",
+    "Moreirense",
+    4,
+    2
+   ],
+   [
+    "Liga Portugal",
+    "Académico Viseu",
+    "Arouca",
+    1,
+    1
+   ],
+   [
+    "Liga Portugal",
+    "Estoril",
+    "Santa Clara",
+    2,
+    0
+   ],
+   [
+    "Liga Portugal",
+    "Marítimo",
+    "Rio Ave",
+    1,
+    2
+   ],
+   [
+    "Liga Portugal",
+    "Gil Vicente",
+    "Sporting CP",
+    0,
+    4
+   ],
+   [
+    "Liga Portugal",
+    "Casa Pia AC",
+    "Nacional",
+    0,
+    1
+   ],
+   [
+    "Liga Portugal",
+    "Moreirense",
+    "Famalicão",
+    2,
+    2
+   ],
+   [
+    "Liga Portugal",
+    "Vitória de Guimarães",
+    "Alverca",
+    2,
+    1
+   ],
+   [
+    "Liga Portugal",
+    "FC Porto",
+    "Estrela da Amadora",
+    3,
+    2
+   ],
+   [
+    "First Division A",
+    "Genk",
+    "OH Leuven",
+    0,
+    2
+   ],
+   [
+    "First Division A",
+    "Kortrijk",
+    "Lommel",
+    1,
+    1
+   ],
+   [
+    "First Division A",
+    "RAAL La Louvière",
+    "Royal Antwerp",
+    2,
+    2
+   ],
+   [
+    "First Division A",
+    "SK Beveren",
+    "Cercle Brugge",
+    3,
+    0
+   ],
+   [
+    "First Division A",
+    "Zulte Waregem",
+    "Standard Liège",
+    4,
+    2
+   ],
+   [
+    "First Division A",
+    "Anderlecht",
+    "Sporting Charleroi",
+    3,
+    0
+   ],
+   [
+    "First Division A",
+    "Club Brugge",
+    "Westerlo",
+    2,
+    1
+   ],
+   [
+    "First Division A",
+    "KV Mechelen",
+    "Union St.Gilloise",
+    0,
+    4
+   ],
+   [
+    "First Division A",
+    "Gent",
+    "St.Truiden",
+    2,
+    2
+   ],
+   [
+    "Premiership",
+    "Aberdeen",
+    "Dundee United",
+    1,
+    2
+   ],
+   [
+    "Premiership",
+    "Celtic",
+    "St. Johnstone",
+    5,
+    1
+   ],
+   [
+    "Premiership",
+    "Dundee FC",
+    "Falkirk",
+    1,
+    0
+   ],
+   [
+    "Premiership",
+    "Motherwell",
+    "Kilmarnock",
+    0,
+    1
+   ],
+   [
+    "Premiership",
+    "St. Mirren",
+    "Heart of Midlothian",
+    0,
+    5
+   ],
+   [
+    "Premiership",
+    "Hibernian",
+    "Rangers",
+    1,
+    2
+   ],
+   [
+    "Premiership",
+    "Dundee United",
+    "St. Mirren",
+    0,
+    2
+   ],
+   [
+    "Premiership",
+    "Falkirk",
+    "Aberdeen",
+    0,
+    0
+   ],
+   [
+    "Premiership",
+    "Kilmarnock",
+    "Dundee FC",
+    3,
+    1
+   ],
+   [
+    "Premiership",
+    "Heart of Midlothian",
+    "Motherwell",
+    3,
+    0
+   ],
+   [
+    "Süper Lig",
+    "Galatasaray",
+    "Rizespor",
+    3,
+    2
+   ],
+   [
+    "Süper Lig",
+    "Konyaspor",
+    "Gaziantep FK",
+    2,
+    0
+   ],
+   [
+    "Süper Lig",
+    "Amed Sportif",
+    "Alanyaspor",
+    1,
+    1
+   ],
+   [
+    "Süper Lig",
+    "Başakşehir",
+    "Fenerbahçe",
+    2,
+    2
+   ],
+   [
+    "Süper Lig",
+    "Erzurumspor FK",
+    "Kocaelispor",
+    2,
+    2
+   ],
+   [
+    "Süper Lig",
+    "Beşiktaş",
+    "Samsunspor",
+    6,
+    2
+   ],
+   [
+    "Süper Lig",
+    "Gençlerbirliği",
+    "Eyüpspor",
+    0,
+    0
+   ],
+   [
+    "Süper Lig",
+    "Trabzonspor",
+    "Çorum FK",
+    3,
+    0
+   ],
+   [
+    "Süper Lig",
+    "Kasımpaşa",
+    "Göztepe",
+    1,
+    1
+   ],
+   [
+    "Süper Lig",
+    "Çorum FK",
+    "Amed Sportif",
+    0,
+    4
+   ],
+   [
+    "Süper Lig",
+    "Erzurumspor FK",
+    "Kasımpaşa",
+    0,
+    1
+   ],
+   [
+    "Süper Lig",
+    "Alanyaspor",
+    "Samsunspor",
+    1,
+    2
+   ],
+   [
+    "Süper Lig",
+    "Eyüpspor",
+    "Galatasaray",
+    0,
+    4
+   ],
+   [
+    "Süper Lig",
+    "Kocaelispor",
+    "Gençlerbirliği",
+    2,
+    1
+   ],
+   [
+    "Süper Lig",
+    "Göztepe",
+    "Konyaspor",
+    3,
+    1
+   ],
+   [
+    "Süper Lig",
+    "Rizespor",
+    "Başakşehir",
+    2,
+    0
+   ],
+   [
+    "Süper Lig",
+    "Fenerbahçe",
+    "Trabzonspor",
+    3,
+    1
+   ],
+   [
+    "Saudi Pro League",
+    "Neom SC",
+    "Al Kholood",
+    1,
+    3
+   ],
+   [
+    "Saudi Pro League",
+    "Al Khaleej",
+    "Al Ittihad",
+    2,
+    2
+   ],
+   [
+    "Saudi Pro League",
+    "Al Ahli",
+    "Al-Faisaly",
+    2,
+    1
+   ],
+   [
+    "Saudi Pro League",
+    "Al Nassr FC",
+    "Al Qadsiah",
+    1,
+    0
+   ],
+   [
+    "Saudi Pro League",
+    "Al-Fayha",
+    "Al Fateh FC",
+    3,
+    1
+   ],
+   [
+    "Saudi Pro League",
+    "Al Riyadh",
+    "Al Hazem",
+    2,
+    6
+   ],
+   [
+    "Saudi Pro League",
+    "Abha",
+    "Al Kholood",
+    1,
+    1
+   ],
+   [
+    "Saudi Pro League",
+    "Abha",
+    "Al Riyadh",
+    0,
+    0
+   ],
+   [
+    "Saudi Pro League",
+    "Al-Faisaly",
+    "Al Khaleej",
+    3,
+    1
+   ],
+   [
+    "Saudi Pro League",
+    "Al Diriyah",
+    "Al-Fayha",
+    1,
+    1
+   ],
+   [
+    "Saudi Pro League",
+    "Al Qadsiah",
+    "Al Fateh FC",
+    2,
+    1
+   ],
+   [
+    "Saudi Pro League",
+    "Al Kholood",
+    "Al Hilal",
+    2,
+    2
+   ],
+   [
+    "Saudi Pro League",
+    "Al Ittihad",
+    "Al Ahli",
+    1,
+    1
+   ],
+   [
+    "Saudi Pro League",
+    "Neom SC",
+    "Al-Taawoun",
+    0,
+    0
+   ],
+   [
+    "Saudi Pro League",
+    "Al-Ettifaq",
+    "Al Hazem",
+    2,
+    1
+   ],
+   [
+    "Saudi Pro League",
+    "Al Nassr FC",
+    "Al Shabab",
+    2,
+    1
+   ]
+  ],
+  "upsets": [
+   {
+    "w": "Monza",
+    "l": "Como",
+    "score": "2-0 at home",
+    "wr": 54.8,
+    "lr": 78.0,
+    "note": "The biggest gap between winner and loser of any game in the top five leagues this week. Monza have the lowest-valued squad in Serie A."
+   },
+   {
+    "w": "Lecce",
+    "l": "SSC Napoli",
+    "score": "1-0 away",
+    "wr": 55.8,
+    "lr": 71.2,
+    "note": "Lecce's squad value rates 46.8 on our scale, Napoli's 67.4."
+   },
+   {
+    "w": "Hull City",
+    "l": "AFC Bournemouth",
+    "score": "2-0 away",
+    "wr": 56.1,
+    "lr": 70.3,
+    "note": "Hull have the lowest-valued squad in the Premier League."
+   },
+   {
+    "w": "1. FC Köln",
+    "l": "RB Leipzig",
+    "score": "4-1 at home",
+    "wr": 65.0,
+    "lr": 78.5,
+    "note": "Leipzig are the second most over-achieving side in the top five leagues this season."
+   }
+  ],
+  "spotlight": "Köln 4-1 Leipzig cuts against the season so far. Leipzig's players rate 86.5, which is 12.4 points above what their squad value usually buys, second only to Frosinone in the top five leagues. Köln's squad value rates 53.6 to Leipzig's 70.6.",
+  "resTitle": "4 to 13 December: every result",
+  "goalsTitle": "Goals per game, 4 to 13 December"
+ },
+ "dataNote": "Season numbers come from FotMob, collected on 14 December. Where FotMob is ahead of our Sofascore file, FotMob's minutes, goals, assists, xG and xA are used; other per-90 numbers are Sofascore's to 4 December, because Sofascore has blocked our collector since 8 December. Results cover 4 to 13 December.",
+ "xi": {
+  "title": "The best XIs of the season so far",
+  "intro": "Each player is placed in his best role, scored 0 to 100 against everyone at his position worldwide and adjusted for league strength. Minimum 900 minutes.",
+  "potw": "There is no Team or Player of the Week in this issue. Our season totals changed source during the week, so the change in a player's numbers would not measure his week fairly. Both return once a full week has been collected on one source.",
+  "showWeek": false
+ },
+ "finishing": {
+  "title": "Raphinha is 5.7 goals ahead of his expected total, the most in the top five leagues",
+  "intro": "Every dot is a top-five-league player with at least two expected goals or three goals. Above the line he is scoring more than his chances deserve; below it, fewer. Felix Nmecha, a holding midfielder, has 7 goals from 2 expected. Karim Adeyemi has 3 from 7.2, the worst gap in the top five leagues.",
+  "creatorsTitle": "Creators: Javier Hernández has 7 assists from 1.7 expected",
+  "creatorsNote": "Assists depend on team-mates finishing, so expected assists (xA) are the fairer measure of the pass itself. Espanyol's Javier Hernández has 7 assists from 1.7 expected, Harry Kane 8 from 2.9 and Nicola Zalewski 7 from 2.1. At the other end, Julian Ryerson has created 3.4 expected assists and has none to show for it, and Fulham's Alex Iwobi has 3.2 and none.",
+  "more": "Finishing runs hot and cold. After 15 games a player several goals above his expected total is usually on a good run, and a big minus is more often bad luck than bad feet. Raphinha has 19 goals and is 5.7 ahead of his expected total; Adeyemi, now at Barcelona with him, has 3 from 7.2 expected."
+ },
+ "teams": {
+  "title": "Frosinone, Leipzig and Paderborn play far above their squad values",
+  "intro": "Each dot is a top-five-league club: squad value along the bottom (market value on a log scale, 0 to 100), how well its players perform up the side. The dashed line is what that money usually buys.",
+  "hotTitle": "Finishing: Barcelona are 9.5 goals above expected, Venezia 10.5 below",
+  "elsewhereTitle": "Beyond the top five",
+  "elsewhere": "Stockport County of League One rate 82.4 on performance with a squad value of 20.6, the biggest over-achiever among the leagues we rate as strong. In the Championship, Burnley sit 14.2 points below what their squad should deliver.",
+  "more": "The line is fitted on 96 top-five-league clubs with complete data. On average, every 10 points of squad value buys about 2.5 points of player performance. Frosinone sit 12.9 points above the line, RB Leipzig 12.4, Paderborn 11.4, Marseille 11.2 and Como 9.6. Below it: Hamburger SV (14.6 under), Sunderland (13.1), Parma (12.5), Crystal Palace (11.8) and Genoa (11.7). Tap a league to see only its clubs."
+ },
+ "watch": {
+  "title": "Ones to watch, at every level of the game",
+  "intro": "Players aged 23 or under with at least 600 minutes, ranked on their league-adjusted best-role score, two per position at most. The green shape on each card is the player; the dashed outline is the median top-five-league player in his position. Tap a card for the full profile.",
+  "levels": {
+   "top": "Top five leagues",
+   "mid": "Strong leagues",
+   "low": "Lower leagues"
+  },
+  "pick": "Jon Martin, 20, of Real Sociedad rates 97.0 as a stopper, the highest of any player aged 23 or under in the top five leagues. Outside them, Massire Sylla, a 21-year-old centre-back at Union Saint-Gilloise, rates 96.6.",
+  "levelNotes": {
+   "top": "Premier League, La Liga, Serie A, Bundesliga, Ligue 1.",
+   "mid": "Leagues with a strength factor of 0.60 or more, such as Portugal, Belgium, the Netherlands, Brazil and the Championship.",
+   "low": "Everything below that. Scores are league-adjusted, so a high score here is worth less than the same score in a stronger league."
+  }
+ },
+ "value": {
+  "title": "Ángel Pérez rates 24.6 points above what his price usually buys",
+  "intro": "Top-five-league outfield players with 900+ minutes. The curve is the score that a given market value usually buys. Far above it are the bargains; far below it, the players being paid for something they are not doing this season.",
+  "bargainsTitle": "Bargains",
+  "priceyTitle": "Overpriced this season",
+  "restTitle": "Bargain bin, outside the top five",
+  "more": "Alavés' Ángel Pérez rates 95.9 as an attacking eight. Yuri Berchiche, 36, rates 92.9, 24 points above expectation, and Niclas Füllkrug 95.3, 23.7 above. At the other end, Bournemouth's Rayan rates 52.8, 25.1 points below what his price usually buys."
+ },
+ "twins": {
+  "title": "Same game, a fraction of the price",
+  "intro": "For one star at each position we looked for the closest match on league-adjusted skills among much cheaper players outside the top five leagues. The radar overlays the two; the bars below show exactly where the cheaper player falls short and where he is better. Tap either player for his full card.",
+  "lead": "",
+  "notes": {}
+ },
+ "kings": {
+  "title": "Stat kings",
+  "intro": "Leaders per 90 minutes in the top five leagues, minimum 900 minutes. The small figure under each name is his season total. Tap a player for his card."
+ },
+ "leagues": {
+  "title": "Brazil's Série A is the strongest league outside the top five",
+  "intro": "Each bar runs from a league's 10th to 90th percentile player on league-adjusted scores, with the median marked. The Bundesliga has the highest median at 77.6, then Ligue 1 at 75.7. Brazil's Série A is next at 74.2, ahead of Serie A (73.6) and the Premier League (73.4). Switzerland's Super League, at 72.5, is the best of the rest in Europe."
+ },
+ "ages": {
+  "title": "21-year-olds score higher than any other age",
+  "intro": "Average score by age, top-five-league outfield players with 900+ minutes. Dot size shows how many players are that age; faded dots have fewer than 10 players. Below: the teenagers playing the most, and the best players aged 33 or over."
+ },
+ "cards": {
+  "title": "The referee's notebook",
+  "intro": "Most cards per 90 minutes, top five leagues, 900+ minutes. A red counts as two."
+ },
+ "method": "Scores are Deep Scout's league-adjusted best-role ratings (0 to 100, percentile against the same position worldwide). Team scores are half player performance and half squad value. Expected lines are fitted on this season's data. Season data: FotMob and Sofascore for 2026/27, market values from Transfermarkt. Results: FotMob. Transfer stories are as reported by the outlets named. For personal use only.",
+ "explorer": {
+  "title": "Pick any two numbers and see who stands out",
+  "intro": "Every top-five-league player with 900+ minutes, per 90 minutes. Choose a position and two stats; the dashed lines are the medians, so the top-right corner is where players do a lot of both. The six furthest into that corner are labelled. Tap any dot for the player, or search by name."
+ },
+ "breakthrough": {
+  "title": "The next breakthrough",
+  "intro": "Players aged 21 or under, playing outside the top five leagues, whose league-adjusted numbers already match or beat the average top-five-league player in their position.",
+  "chartTitle": "Every U21 we checked",
+  "chartNote": "Each dot is an outfield player aged 21 or under with 600+ minutes outside the top five, within 15 points of the top-five average for his position or above it. Higher means further above that average (the dashed line). Further right means a stronger league. Bigger dots have played more. Green dots clear the bar. Tap any dot, or search by name.",
+  "more": [
+   "Updated with this week's data. Issue 1 profiled twelve of these players in depth; the chart and list below show where everyone stands now."
+  ],
+  "spotTitle": "",
+  "spotNote": "",
+  "listTitle": "The list",
+  "listNote": "Filter by area of the pitch. Tap any card for the full player card.",
+  "deep": []
+ }
+}
